@@ -36,6 +36,9 @@ Whenever the user asks to write, research, draft, or publish a blog post or tech
    - **BANNED**: Assigning the exact same `"date"` in `blog/posts.json` to multiple blog posts. Same-date clustering looks like an automated batch dump and dilutes RSS/syndication visibility.
    - **MANDATORY**: Every blog post must have a unique publication date spaced at least 2–3 days apart, aligned with the actual git commit timeline of the underlying engineering repository.
 
+8. **Confidentiality & Scope Exclusion**:
+   - **BANNED**: Publishing, referencing, or naming any private third-party course-authoring platforms, audition directories, or double-blind unpublished academic manuscripts in public blog posts, portfolio pages, or GitHub metadata. Always check [`g:\ReplitProjects\GITHUB_PUBLISH_CHECKLIST.md`](file:///g:/ReplitProjects/GITHUB_PUBLISH_CHECKLIST.md) for the local exclusion list before proposing or publishing workspace-derived topics.
+
 ---
 
 ## 🌟 Mandatory Project Release & GitHub Discoverability Standard
